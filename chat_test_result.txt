@@ -1,0 +1,26 @@
+{
+  "answer": "Answer: Algebra is a branch of mathematics that deals with solving linear equations and their solutions.\n\nRelated lessons:\n1. Solving linear equations in one variable - this lesson covers the basics of linear equations, including finding the solution to a given equation.\n2. Fractions - this lesson introduces students to fraction notation, numerator and denominator, and how they relate to solving fractions.\n\nCurriculum passages:\n1. Title: Algebra - linear equations\nSubject: Mathematics\nGradue: Form 3\nContent: Solving linear equations and examples.\n\n2. Title: Fractions - basic\nSubject: Mathematics\nGradue: Primary 6\nContent: Introduction to fraction notation, numerator and denominator.",
+  "retrieved": [
+    {
+      "id": 2,
+      "title": "Sarufi ya sentensi",
+      "grade": "Primary 6",
+      "subject": "Kiswahili",
+      "content": "Maelezo mafupi kuhusu sarufi ya sentensi."
+    },
+    {
+      "id": 4,
+      "title": "Algebra - linear equations",
+      "grade": "Form 3",
+      "subject": "Mathematics",
+      "content": "Solving linear equations and examples."
+    },
+    {
+      "id": 1,
+      "title": "Fractions - basics",
+      "grade": "Primary 6",
+      "subject": "Mathematics",
+      "content": "Introduction to fractions, numerator and denominator."
+    }
+  ]
+}

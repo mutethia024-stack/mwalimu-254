@@ -1,0 +1,7 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+backend/ai_tutor.db
+backend/app/data/
+*.env
