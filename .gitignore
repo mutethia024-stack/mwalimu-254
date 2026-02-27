@@ -1,7 +1,27 @@
+# Virtual environments
 venv/
 .venv/
+
+# Python cache
 __pycache__/
 *.pyc
-backend/ai_tutor.db
-backend/app/data/
+*.pyo
+*.pyd
+
+# Environment files
+.env
 *.env
+
+# Database
+backend/ai_tutor.db
+
+# Generated data
+backend/data/
+*.npy
+
+# Logs
+*.log
+*.txt
+
+# Executables
+*.exe
